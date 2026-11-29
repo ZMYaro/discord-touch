@@ -1,7 +1,7 @@
 {
-	"manifest_version": 2,
+	"manifest_version": 3,
 	"name": "Touch-Friendliness for Discord",
-	"version": "3.0",
+	"version": "4.0",
 	"description": "Makes some things in Discord larger and easier to tap on a touch screen.",
 	"icons": {
 		"16": "images/icon_16.png",
@@ -11,10 +11,6 @@
 		"128": "images/icon_128.png",
 		"256": "images/icon_256.png"
 	},
-	
-	"permissions": [
-		"*://discord.com/channels/*"
-	],
 	
 	"content_scripts": [{
 		"matches": [
